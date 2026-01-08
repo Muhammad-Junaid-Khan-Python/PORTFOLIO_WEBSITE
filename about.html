@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Portfolio - About</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #0a0a0a;
+        color: #e0e0e0;
+        line-height: 1.6;
+      }
+      header {
+        background-color: #1a1a1a;
+        padding: 1.2rem 2rem;
+        box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 2px solid #333;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 3.2rem;
+      }
+      nav a {
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 1.55rem;
+        padding: 0.8rem 1.8rem;
+        border-radius: 4px;
+        transition: all 0.3s;
+      }
+      nav a:hover {
+        background-color: #333;
+        color: #00ff88;
+      }
+
+      .banner {
+        margin-top: 80px;
+        height: 400px;
+        background-image: url('about.png');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      .banner::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.4);
+      }
+
+      main {
+        padding: 2.5rem 2rem;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .about-content {
+        background: #1a1a1a;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 255, 136, 0.1);
+        border: 1px solid #2a2a2a;
+      }
+      h2 {
+        color: #00ff88;
+        margin-bottom: 1.2rem;
+      }
+      p {
+        margin-bottom: 1.2rem;
+        color: #e0e0e0;
+        text-align: justify;
+      }
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+        margin-top: 2rem;
+        border-top: 2px solid #333;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="banner"></section>
+
+    <main>
+      <div class="about-content">
+        <h2>Who Am I?</h2>
+        <p>
+          I am Azlan Junaid, a dedicated first-year Computer Science student at
+          the University of Engineering and Technology (UET), Lahore. My
+          academic journey is fueled by a deep interest in algorithms, software
+          logic, and the power of technology to solve real-world problems.
+        </p>
+
+        <h2>Academic Strengths</h2>
+        <p>
+          I maintain a strong grip on core subjects including Mathematics,
+          Physics, and Computer Science. My analytical mindset helps me break
+          down complex topics into understandable concepts – a skill I apply
+          both in my studies and while tutoring.
+        </p>
+
+        <h2>As a Home Tutor</h2>
+        <p>
+          For the past year, I've been providing home tuition to O/A-Level and
+          Matric students. My focus is not just on exam preparation but on
+          building a solid conceptual foundation. Many of my students have shown
+          significant improvement in their grades and confidence.
+        </p>
+
+        <h2>Beyond Coding</h2>
+        <p>
+          When I'm away from the screen, I enjoy playing chess (which sharpens
+          my strategic thinking), watching documentaries on NETFLIX, and
+          occasionally exploring UI design ideas. I also love collaborating on
+          team projects - I believe great things happen when minds work
+          together!
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; Presented by : @Junaid Khan(81) @Aryan Ahmad(93) @Azlan
+        Farooq(102).
+      </p>
+    </footer>
+  </body>
+</html>

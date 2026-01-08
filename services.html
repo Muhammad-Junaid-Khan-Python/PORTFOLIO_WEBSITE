@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio - Services</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1a1a1a;
+      padding: 1.2rem 2rem;
+      box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #333;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 3.2rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 1.55rem;
+      padding: 0.8rem 1.8rem;
+      border-radius: 4px;
+      transition: all 0.3s;
+    }
+    nav a:hover {
+      background-color: #333;
+      color: #00ff88;
+    }
+
+    .banner {
+      margin-top: 80px;
+      height: 400px;
+      background-image: url('MY SERVICES.png');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .banner::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .portfolio-section {
+      padding: 2.5rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .portfolio-section img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 255, 136, 0.2);
+      margin-bottom: 2rem;
+      border: 2px solid #2a2a2a;
+    }
+
+    .portfolio-post {
+      margin-top: 2rem;
+      padding: 2rem;
+      background: #1a1a1a;
+      border-radius: 8px;
+      border: 1px solid #2a2a2a;
+    }
+
+    .portfolio-post h3 {
+      color: #00ff88;
+      margin-bottom: 1rem;
+    }
+
+    .portfolio-post img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 255, 136, 0.2);
+      border: 2px solid #2a2a2a;
+    }
+
+    main {
+      padding: 2.5rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .services-intro {
+      background: #1a1a1a;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 255, 136, 0.1);
+      margin-bottom: 2rem;
+      border: 1px solid #2a2a2a;
+    }
+    .services-intro p {
+      color: #e0e0e0;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.8rem;
+    }
+    .service-card {
+      background: #0a0a0a;
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid #333;
+      transition: all 0.3s;
+    }
+    .service-card:hover {
+      border-color: #00ff88;
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 255, 136, 0.3);
+    }
+    .service-card h3 {
+      color: #00ff88;
+      margin-bottom: 0.8rem;
+    }
+    .service-card p {
+      color: #e0e0e0;
+      font-size: 1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #1a1a1a;
+      color: #e0e0e0;
+      margin-top: 2rem;
+      border-top: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner"></section>
+
+  <section class="portfolio-section">
+    <img src="services.png" alt="My Portfolio Overview">
+  </section>
+
+  <main>
+    <div class="services-intro">
+      <p>As a CS student and professional home tutor, I offer practical and affordable services tailored for students and beginners. My goal is to make learning effective, stress-free, and results-driven.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Web Design</h3>
+        <p>Clean, responsive personal or academic websites built with HTML & CSS – perfect for students and small projects.</p>
+      </div>
+      <div class="service-card">
+        <h3>Basic C++ Programming</h3>
+        <p>Help with logic, debugging, or writing beginner-level C++ programs for assignments and projects.</p>
+      </div>
+      <div class="service-card">
+        <h3>Home Tutoring</h3>
+        <p>Personalized coaching in Mathematics, Physics, and Computer Science for Matric, O-Levels, and Intermediate students.</p>
+      </div>
+      <div class="service-card">
+        <h3>Problem Solving</h3>
+        <p>Learn how to approach and solve programming or math problems step-by-step with clear logic.</p>
+      </div>
+      <div class="service-card">
+        <h3>Team Project Support</h3>
+        <p>Collaborative help in school/college group projects – from planning to basic implementation.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-post">
+      <h3>Featured Portfolio Post</h3>
+      <img src="My port- folio.png" alt="Portfolio Post">
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; Presented by : @Junaid Khan(81) @Aryan Ahmad(93) @Azlan Farooq(102).</p>
+  </footer>
+</body>
+</html>

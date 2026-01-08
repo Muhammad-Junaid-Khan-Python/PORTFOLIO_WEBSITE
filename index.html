@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Portfolio</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #0a0a0a;
+        color: #e0e0e0;
+        line-height: 1.6;
+      }
+
+      header {
+        background-color: #1a1a1a;
+        padding: 1rem 2rem;
+        box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 2px solid #333;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 1.55rem;
+        padding: 0.8rem 1.8rem;
+        border-radius: 4px;
+        transition: all 0.3s;
+      }
+
+      nav a:hover {
+        background-color: #333;
+        color: #00ff88;
+      }
+
+      .hero-banner {
+        margin-top: 80px;
+        height: 400px;
+        background-image: url('index.png');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      .hero-banner::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.4);
+      }
+
+      main {
+        padding: 2rem;
+        max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      section {
+        margin-bottom: 3rem;
+        padding: 2rem;
+        background: #1a1a1a;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 255, 136, 0.1);
+        border: 1px solid #2a2a2a;
+      }
+
+      h1,
+      h2 {
+        margin-bottom: 1rem;
+        color: #00ff88;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        color: #e0e0e0;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1rem;
+      }
+
+      .service-card {
+        background: #0a0a0a;
+        padding: 1.2rem;
+        border-radius: 6px;
+        text-align: center;
+        border: 1px solid #333;
+        transition: all 0.3s;
+      }
+
+      .service-card:hover {
+        border-color: #00ff88;
+        transform: translateY(-5px);
+        box-shadow: 0 4px 12px rgba(0, 255, 136, 0.3);
+      }
+
+      .service-card h3 {
+        color: #00ff88;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 0.75rem;
+        margin: 0.5rem 0;
+        border: 1px solid #333;
+        border-radius: 4px;
+        font-family: Arial, sans-serif;
+        background-color: #0a0a0a;
+        color: #e0e0e0;
+      }
+
+      .contact-form input:focus,
+      .contact-form textarea:focus {
+        outline: none;
+        border-color: #00ff88;
+      }
+
+      .contact-form textarea {
+        height: 120px;
+        resize: vertical;
+      }
+
+      .contact-form button {
+        background-color: #00ff88;
+        color: #0a0a0a;
+        border: none;
+        padding: 0.75rem 2rem;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-top: 0.5rem;
+        transition: all 0.3s;
+      }
+
+      .contact-form button:hover {
+        background-color: #00cc6f;
+        transform: scale(1.05);
+      }
+
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+        margin-top: 2rem;
+        border-top: 2px solid #333;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="hero-banner"></div>
+
+    <main>
+      <section id="home">
+        <h1>Welcome to My Portfolio!</h1>
+        <p>
+          Hi there! I'm a student and aspiring developer. This is my personal
+          space to share what I do, what I love, and how you can reach me.
+        </p>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I'm currently studying CS from UET Lahore. I enjoy solving problems,
+          learning new tech, and building simple but useful projects.
+        </p>
+        <p>
+          When I'm not coding, you'll find me playing Chess, watching Netflix
+          for refreshment, or exploring new ideas!
+        </p>
+      </section>
+
+      <section id="services">
+        <h2>My Services</h2>
+        <p>Here are some things I can help with (or am learning to do well):</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Web Design</h3>
+            <p>Clean, basic websites using HTML & CSS.</p>
+          </div>
+          <div class="service-card">
+            <h3>Basic Coding</h3>
+            <p>Simple programs in C++ and other beginner-friendly languages.</p>
+          </div>
+          <div class="service-card">
+            <h3>Home Teaching</h3>
+            <p>
+              I am a professional Home Tutor, I have strong grip on Mathematics,
+              Physics and Computer.
+            </p>
+            <p>
+              On the basis of my strong skills I can help students to secure
+              good marks in Final Exams.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Problem Solving</h3>
+            <p>Breaking down tasks into manageable steps.</p>
+          </div>
+          <div class="service-card">
+            <h3>Team Projects</h3>
+            <p>Collaborating with others to build something great!</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Get In Touch</h2>
+        <p>Feel free to send me a message using the form below:</p>
+
+        <form class="contact-form" action="#" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; Presented by : @Junaid Khan(81) @Aryan Ahmad(93) @Azlan
+        Farooq(102).
+      </p>
+    </footer>
+  </body>
+</html>

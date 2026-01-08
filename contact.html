@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio - Contact</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1a1a1a;
+      padding: 1.2rem 2rem;
+      box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #333;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 3.2rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 1.55rem;
+      padding: 0.8rem 1.8rem;
+      border-radius: 4px;
+      transition: all 0.3s;
+    }
+    nav a:hover {
+      background-color: #333;
+      color: #00ff88;
+    }
+
+    .banner {
+      margin-top: 80px;
+      height: 400px;
+      background-image: url('contact.png');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .banner::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    main {
+      padding: 2.5rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .contact-info {
+      background: #1a1a1a;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 255, 136, 0.1);
+      margin-bottom: 2rem;
+      border: 1px solid #2a2a2a;
+    }
+    .contact-info p {
+      margin-bottom: 1rem;
+      color: #e0e0e0;
+    }
+    .contact-info strong {
+      color: #00ff88;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.85rem;
+      margin: 0.7rem 0;
+      border: 1px solid #333;
+      border-radius: 6px;
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: #00ff88;
+    }
+    .contact-form textarea {
+      height: 130px;
+      resize: vertical;
+    }
+    .contact-form button {
+      background-color: #00ff88;
+      color: #0a0a0a;
+      border: none;
+      padding: 0.85rem 2.2rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1.05rem;
+      margin-top: 0.5rem;
+      transition: all 0.3s;
+    }
+    .contact-form button:hover {
+      background-color: #00cc6f;
+      transform: scale(1.05);
+    }
+    .social-links {
+      background: #1a1a1a;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 255, 136, 0.1);
+      margin-top: 2rem;
+      border: 1px solid #2a2a2a;
+    }
+    .social-links h3 {
+      color: #00ff88;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+    .link-card {
+      background: #0a0a0a;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid #333;
+      transition: all 0.3s;
+    }
+    .link-card:hover {
+      border-color: #00ff88;
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 255, 136, 0.3);
+    }
+    .link-card a {
+      text-decoration: none;
+      color: #00ff88;
+      font-weight: bold;
+      display: block;
+      font-size: 1.1rem;
+    }
+    .link-card p {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #999;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #1a1a1a;
+      color: #e0e0e0;
+      margin-top: 2rem;
+      border-top: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner"></section>
+
+  <main>
+    <div class="contact-info">
+      <p>Feel free to reach out if you need help with tutoring, programming guidance, or a simple web project. I'm happy to assist students and beginners!</p>
+      <p><strong>Email:</strong> AICT_Group_Project@gmail.com </p>
+      <p><strong>Location:</strong> Lahore, Pakistan</p>
+      <p>I usually respond within 24-48 hours.</p>
+    </div>
+
+    <form class="contact-form" action="#" method="POST">
+      <input type="text" name="name" placeholder="Your Full Name" required />
+      <input type="email" name="email" placeholder="Your Email Address" required />
+      <textarea name="message" placeholder="How can I help you?" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="social-links">
+      <h3>Connect With Me</h3>
+      <div class="links-grid">
+        <div class="link-card">
+          <a href="https://www.linkedin.com/in/junaid-khan-uet" target="_blank">LinkedIn</a>
+          <p>Professional Network</p>
+        </div>
+        <div class="link-card">
+          <a href="https://github.com/Muhammad-Junaid-Khan-Python" target="_blank">GitHub</a>
+          <p>Code Portfolio</p>
+        </div>
+        <div class="link-card">
+          <a href="mailto:khanjunaid225520@gmail.com">Email</a>
+          <p>Direct Contact</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; Presented by : @Junaid Khan(81) @Aryan Ahmad(93) @Azlan Farooq(102).</p>
+  </footer>
+</body>
+</html>
